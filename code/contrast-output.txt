@@ -1,0 +1,47 @@
+B = 1.223152941, minimum after rounding = 1.125538958
+LL order 1536, radial basis 18, tube LL order 40
+degree 12, quadrature 72, start 1e-07, relative tolerance 2e-10
+d 1.1486403105
+law                   0.000          0.125          0.250          0.500          1.000
+LL             0.0131701300   0.0128740032   0.0120426722   0.0093998835   0.0042749167
+frozen GP      0.0132280665   0.0129305741   0.0120954111   0.0094404702   0.0042922927
+Gerbier        0.0223374786   0.0218351488   0.0204241316   0.0159313587   0.0072007115
+radial GP      0.0219724878   0.0214790298   0.0200929192   0.0156791863   0.0070985931
+tube LL        0.0096343337   0.0094213002   0.0088231015   0.0069194044   0.0032067247
+Maximum absolute error at zero frequency 2.083e-12
+law                   Lambda               V           -H''/2
+LL              0.1152690126    0.1709536283    0.0197935090
+frozen GP       0.1155245301    0.1713789843    0.0198871313
+Gerbier         0.1505852700    0.2254249753    0.0342038006
+radial GP       0.1493314080    0.2231633778    0.0335745767
+tube LL         0.0984716948    0.1430987508    0.0141371820
+thresholds on nu for comparison by V, curvature and Jensen
+radial GP  vs frozen GP   0.54979744  0.51948897  0.56286592
+Gerbier    vs frozen GP   0.55705668  0.52541820  0.57067063
+frozen GP  vs LL          0.05460638  0.05469662  0.05473716
+frozen GP  vs tube LL     0.44589437  0.43001206  0.45258822
+LL         vs tube LL     0.44309477  0.42752675  0.44966700
+LL order 2048, radial basis 30, tube LL order 64
+degree 18, quadrature 128, start 1e-09, relative tolerance 2e-12
+d 1.1486403105
+law                   0.000          0.125          0.250          0.500          1.000
+LL             0.0131701300   0.0128740032   0.0120426722   0.0093998835   0.0042749167
+frozen GP      0.0132280665   0.0129305741   0.0120954111   0.0094404702   0.0042922927
+Gerbier        0.0223374786   0.0218351488   0.0204241316   0.0159313587   0.0072007115
+radial GP      0.0219724878   0.0214790298   0.0200929192   0.0156791863   0.0070985931
+tube LL        0.0096343337   0.0094213002   0.0088231015   0.0069194044   0.0032067247
+Maximum absolute error at zero frequency 2.533e-14
+law                   Lambda               V           -H''/2
+LL              0.1152690125    0.1709536281    0.0197935089
+frozen GP       0.1155245301    0.1713789842    0.0198871313
+Gerbier         0.1505852699    0.2254249750    0.0342038005
+radial GP       0.1493314079    0.2231633776    0.0335745766
+tube LL         0.0984716948    0.1430987505    0.0141371820
+thresholds on nu for comparison by V, curvature and Jensen
+radial GP  vs frozen GP   0.54979744  0.51948897  0.56286592
+Gerbier    vs frozen GP   0.55705668  0.52541820  0.57067063
+frozen GP  vs LL          0.05460638  0.05469662  0.05473716
+frozen GP  vs tube LL     0.44589438  0.43001206  0.45258822
+LL         vs tube LL     0.44309477  0.42752675  0.44966700
+Maximum absolute change in reflected power 2.466e-12
+Maximum absolute changes in Lambda, V, curvature 6.953e-11 2.971e-10 6.12e-11

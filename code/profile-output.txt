@@ -1,0 +1,2 @@
+order 1536 to 2048, degree 18 to 26, W=0.5 mm
+speeds max change (mm/s) 7.29e-12, energy ratios max change 2.233e-12
